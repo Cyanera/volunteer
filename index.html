@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بوابة الانضمام للفرص التطوعية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1 class="title">بوابة الانضمام للفرص التطوعية</h1>
+    <p class="subtitle">أدخلي رقمك الجامعي، واختاري النشاط الذي شاركتِ فيه، للتحقق من استحقاقك لرابط الفرصة التطوعية.</p>
+
+    <div class="field">
+      <label for="studentId">الرقم الجامعي</label>
+      <input type="text" id="studentId" inputmode="numeric" placeholder="مثال: 2310049" autocomplete="off">
+    </div>
+
+    <div class="field">
+      <label for="activitySelect">النشاط التطوعي</label>
+      <select id="activitySelect">
+        <option value="" disabled selected>اختاري النشاط</option>
+      </select>
+    </div>
+
+    <button class="btn btn-primary" id="checkBtn">تحقق</button>
+
+    <div class="message error" id="errorMsg"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
